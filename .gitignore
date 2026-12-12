@@ -1,0 +1,27 @@
+# Secrets — never commit
+.env
+*.env
+!example.env
+zomato/profiles.yml
+
+# Python
+venv/
+__pycache__/
+*.py[cod]
+
+# Logs
+logs/
+airflow/logs/
+zomato/logs/
+
+# dbt artifacts
+zomato/target/
+zomato/dbt_packages/
+zomato/.user.yml
+
+# Raw data
+data/
+
+# Generated outputs
+AI/review_embeddings.parquet
+ai/review_embeddings.parquet
